@@ -1,0 +1,43 @@
+[
+  {
+    "id": 1,
+    "title": "Tech Insights",
+    "category": "Tecnologia",
+    "host": "Marina Ferreira",
+    "episodes": [
+      { "id": 101, "name": "O futuro da IA generativa", "podcastId": 1, "durationMinutes": 42, "releaseDate": "2026-08-01" },
+      { "id": 102, "name": "Arquitetura de microsserviços na prática", "podcastId": 1, "durationMinutes": 55, "releaseDate": "2026-08-08" },
+      { "id": 103, "name": "TypeScript avançado", "podcastId": 1, "durationMinutes": 38, "releaseDate": "2026-08-15" }
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Mente & Corpo",
+    "category": "Saúde",
+    "host": "Rafael Souza",
+    "episodes": [
+      { "id": 201, "name": "Sono e produtividade", "podcastId": 2, "durationMinutes": 30, "releaseDate": "2026-07-20" },
+      { "id": 202, "name": "Nutrição para o dia a dia", "podcastId": 2, "durationMinutes": 45, "releaseDate": "2026-07-27" }
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Economia Descomplicada",
+    "category": "Negócios",
+    "host": "Bruno Tavares",
+    "episodes": [
+      { "id": 301, "name": "Como funciona a taxa Selic", "podcastId": 3, "durationMinutes": 25, "releaseDate": "2026-08-02" },
+      { "id": 302, "name": "Investindo em renda fixa", "podcastId": 3, "durationMinutes": 33, "releaseDate": "2026-08-09" },
+      { "id": 303, "name": "Fintechs e o futuro dos bancos", "podcastId": 3, "durationMinutes": 40, "releaseDate": "2026-08-16" }
+    ]
+  },
+  {
+    "id": 4,
+    "title": "Tech Insights Weekend",
+    "category": "Tecnologia",
+    "host": "Marina Ferreira",
+    "episodes": [
+      { "id": 401, "name": "Bastidores de um SRE", "podcastId": 4, "durationMinutes": 28, "releaseDate": "2026-08-22" }
+    ]
+  }
+]
